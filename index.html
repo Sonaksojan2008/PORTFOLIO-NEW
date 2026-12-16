@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sona K Sojan — BCA student exploring programming, web development and AI.">
+  <title>Sona K Sojan | BCA Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sona home"><span class="brand-mark">S</span><span>sona<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#activities" class="nav-link">Activities</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme" title="Toggle light and dark mode">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> FIRST-YEAR BCA STUDENT</p>
+          <h1>Hi, I'm <span class="accent-text">Sona K Sojan.</span><br>Curious mind. <span class="outline-text">Building</span> what's next.</h1>
+          <p class="hero-role">I am a <span id="typedText" class="accent-text">BCA student</span><span class="typing-cursor">|</span></p>
+          <p class="hero-description">An enthusiastic BCA student passionate about programming, technology, problem-solving and building creative digital solutions. I'm exploring computer science step by step and turning what I learn into practical projects.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my projects <span>↗</span></a>
+            <a class="btn btn-ghost" href="assets/sona-resume.pdf" download>Download résumé <span>↓</span></a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/Sonaksojan2008" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/sona-k-sojan-022954422/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <span class="social-divider"></span><span class="muted">Kochi, Kerala</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-frame">
+            <div class="visual-top"><span></span><span></span><span></span><small>sona / portfolio</small></div>
+            <div class="photo-placeholder" role="img" aria-label="Placeholder for Sona's profile photograph">
+              <div class="photo-initials">SKS</div><span>ADD YOUR PHOTO</span>
+            </div>
+            <div class="floating-tag tag-code"><span>⌘</span> learning by doing</div>
+            <div class="floating-tag tag-ai"><span>✳</span> AI explorer</div>
+          </div>
+          <div class="hero-stamp"><strong>01</strong><span>YEAR<br>OF LEARNING</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Learning today.<br><span class="accent-text">Creating tomorrow.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-lead"><span class="big-quote">“</span><p>I'm at the beginning of my computer science journey, excited by how ideas can become useful digital experiences.</p></div>
+          <div class="about-content">
+            <p>I'm pursuing a <strong>Bachelor of Computer Applications (BCA) — Work Integrated Full Stack AI Development</strong> at <strong>Jain (Deemed-to-be) University, Kochi</strong>. I chose BCA because I enjoy learning how technology works and want to build a strong foundation in software and computing.</p>
+            <p>My current focus is understanding programming fundamentals, improving my problem-solving approach and learning web development. I believe consistency, curiosity and hands-on practice matter more than knowing everything at once.</p>
+            <div class="goal-strip"><div><span class="goal-number">01</span><strong>Build strong basics</strong><small>Programming & computer science</small></div><div><span class="goal-number">02</span><strong>Learn by building</strong><small>Small, meaningful projects</small></div><div><span class="goal-number">03</span><strong>Grow with community</strong><small>Events, teamwork & sharing</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">MY TOOLKIT</p><h2>Skills I'm <span class="accent-text">growing.</span></h2><p class="section-intro">A snapshot of the technologies and concepts I am learning. I update this list as I gain hands-on experience.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="skill-tags"><span>C++ · Learning</span><span>Python · Learning</span><span>Java · To explore</span><span>JavaScript · To explore</span></div></article>
+          <article class="skill-card"><div class="skill-icon">▣</div><h3>Web development</h3><div class="skill-tags"><span>HTML · Learning</span><span>CSS · Learning</span><span>JavaScript · To explore</span></div></article>
+          <article class="skill-card"><div class="skill-icon">◇</div><h3>Computer science</h3><div class="skill-tags"><span>OOP · Learning</span><span>Data structures · To explore</span><span>Operating systems · Learning</span><span>DBMS · To explore</span><span>Networks · To explore</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Tools & platforms</h3><div class="skill-tags"><span>VS Code · Using</span><span>Git & GitHub · Learning</span><span>MySQL · To explore</span><span>Linux · To explore</span></div></article>
+        </div>
+        <p class="small-note">Edit each skill label in <code>index.html</code> to reflect your real experience. Remove anything you haven't started learning.</p>
+      </div>
+    </section>
+
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">PROGRESS, NOT PERFECTION</p><h2>Milestones along<br><span class="accent-text">the way.</span></h2><p class="section-intro">A place to celebrate genuine progress. Replace every sample card with a real achievement and evidence before publishing.</p></div>
+        <div class="achievement-grid">
+          <article class="achievement-card featured"><div class="achievement-top"><span class="achievement-icon">✦</span><span class="category-label">ACADEMIC</span></div><h3>Academic milestone</h3><p>Add a genuine result, subject recognition or academic award here. Keep the description specific and honest.</p><div class="achievement-bottom"><span>Academic year: add year</span><a href="#" class="placeholder-link">Add proof ↗</a></div><div class="proof-placeholder">＋ CERTIFICATE / PROOF IMAGE</div></article>
+          <article class="achievement-card"><div class="achievement-top"><span class="achievement-icon">⌘</span><span class="category-label">PROGRAMMING</span></div><h3>Coding challenge completed</h3><p>Add a beginner challenge, coding-platform milestone or competition you have actually completed.</p><div class="achievement-bottom"><span>Date: add date</span><a href="#" class="placeholder-link">Add link ↗</a></div><div class="proof-placeholder">＋ SCREENSHOT / PROOF</div></article>
+          <article class="achievement-card"><div class="achievement-top"><span class="achievement-icon">▧</span><span class="category-label">PROJECT</span></div><h3>First project published</h3><p>Describe a project you built, what it does and one thing you learned while creating it.</p><div class="achievement-bottom"><span>Date: add date</span><a href="#projects">See projects ↗</a></div><div class="proof-placeholder">＋ PROJECT PREVIEW</div></article>
+          <article class="achievement-card"><div class="achievement-top"><span class="achievement-icon">◎</span><span class="category-label">TECHNICAL EVENT</span></div><h3>Paper presentation experience</h3><p>Presented a review paper on graph-theoretic analysis of Kochi's integrated public transport network.</p><div class="achievement-bottom"><span>December 2026</span><span class="verified-note">Personal milestone</span></div><div class="proof-placeholder">＋ ADD EVENT PHOTO / CERTIFICATE</div></article>
+          <article class="achievement-card"><div class="achievement-top"><span class="achievement-icon">✧</span><span class="category-label">LEARNING</span></div><h3>Course or certification</h3><p>Add the exact course name, provider and skills gained after completing a genuine course.</p><div class="achievement-bottom"><span>Date: add date</span><a href="#" class="placeholder-link">View certificate ↗</a></div><div class="proof-placeholder">＋ CERTIFICATE IMAGE</div></article>
+          <article class="achievement-card"><div class="achievement-top"><span class="achievement-icon">♡</span><span class="category-label">LEADERSHIP & COMMUNITY</span></div><h3>College event volunteering</h3><p>Volunteered in college technical-event activities and gained experience working with a team.</p><div class="achievement-bottom"><span>2026</span><span class="verified-note">Personal milestone</span></div><div class="proof-placeholder">＋ ADD VOLUNTEER PROOF</div></article>
+        </div>
+        <p class="integrity-note"><span>✳</span> Authenticity matters: sample cards are prompts, not claims. Add dates, certificates and links only when you have them.</p>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="projects">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">MADE WHILE LEARNING</p><h2>Projects & <span class="accent-text">experiments.</span></h2><p class="section-intro">Start small, understand the code and improve each version. These are project slots and ideas—replace them with your own work.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-preview preview-one"><span class="preview-symbol">01</span><span class="preview-caption">WEB / DESIGN</span></div><div class="project-body"><div class="project-meta"><span>HTML · CSS · JS</span><span>01</span></div><h3>Personal Portfolio</h3><p>A responsive website to introduce myself, share my work and document my learning journey.</p><div class="project-actions"><a href="#" class="text-link placeholder-link">GitHub repo ↗</a><a href="#" class="text-link placeholder-link">Live demo ↗</a></div></div></article>
+          <article class="project-card"><div class="project-preview preview-two"><span class="preview-symbol">02</span><span class="preview-caption">JAVASCRIPT / LOGIC</span></div><div class="project-body"><div class="project-meta"><span>HTML · CSS · JS</span><span>02</span></div><h3>Simple Calculator</h3><p>A beginner-friendly calculator to practise input handling, functions and basic JavaScript logic.</p><div class="project-actions"><a href="#" class="text-link placeholder-link">GitHub repo ↗</a><a href="#" class="text-link placeholder-link">Live demo ↗</a></div></div></article>
+          <article class="project-card"><div class="project-preview preview-three"><span class="preview-symbol">03</span><span class="preview-caption">PYTHON / FUNDAMENTALS</span></div><div class="project-body"><div class="project-meta"><span>PYTHON</span><span>03</span></div><h3>Student Record Manager</h3><p>A console-based mini project to practise storing, viewing and updating student records.</p><div class="project-actions"><a href="#" class="text-link placeholder-link">GitHub repo ↗</a><a href="#" class="text-link placeholder-link">Live demo ↗</a></div></div></article>
+        </div>
+        <p class="small-note">Other ideas: To-do list · Library management system · Number guessing game · Tic-tac-toe. Only list a project as completed when you have built it.</p>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">KEEP LEARNING</p><h2>Courses & <span class="accent-text">certificates.</span></h2><p class="section-intro">Add certificates after successful completion. Use the button to preview a certificate image or open its official verification page.</p></div>
+        <div class="certificate-grid">
+          <article class="certificate-card"><div class="certificate-art"><span>✧</span><small>YOUR CERTIFICATE</small></div><div class="certificate-info"><h3>Programming fundamentals</h3><p>Issuing organisation: add provider</p><span>Completion: add date</span><button class="certificate-button" data-preview="assets/certificate-1.jpg">View certificate ↗</button></div></article>
+          <article class="certificate-card"><div class="certificate-art art-alt"><span>⌘</span><small>YOUR CERTIFICATE</small></div><div class="certificate-info"><h3>Python course</h3><p>Issuing organisation: add provider</p><span>Completion: add date</span><button class="certificate-button" data-preview="assets/certificate-2.jpg">View certificate ↗</button></div></article>
+          <article class="certificate-card"><div class="certificate-art art-third"><span>▣</span><small>YOUR CERTIFICATE</small></div><div class="certificate-info"><h3>Web development workshop</h3><p>Issuing organisation: add provider</p><span>Completion: add date</span><button class="certificate-button" data-preview="assets/certificate-3.jpg">View certificate ↗</button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section activities-section" id="activities">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">BEYOND THE CLASSROOM</p><h2>Showing up, <span class="accent-text">getting involved.</span></h2><p class="section-intro">Events and experiences that help me learn with other students, communicate ideas and contribute to campus life.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">DEC 2026</div><div class="timeline-content"><span class="timeline-type">ACADEMIC PRESENTATION</span><h3>Student paper presentation</h3><p>Presented a review paper about graph-theoretic analysis of Kochi's integrated public transport network, covering metro, Water Metro and bus systems.</p></div></article>
+          <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">2026</div><div class="timeline-content"><span class="timeline-type">VOLUNTEERING</span><h3>College technical events</h3><p>Volunteered in Tecon'26 and Kerala AI Technon activities, gaining exposure to event coordination and teamwork.</p></div></article>
+          <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">ONGOING</div><div class="timeline-content"><span class="timeline-type">LEARNING & COMMUNITY</span><h3>Exploring computer science</h3><p>Building programming fundamentals, practising communication and exploring opportunities to participate in student communities.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container education-layout">
+        <div class="section-heading"><p class="eyebrow">MY LEARNING PATH</p><h2>Education & <span class="accent-text">foundation.</span></h2></div>
+        <div class="education-list">
+          <article class="education-item"><span class="education-year">2026 — PRESENT</span><h3>Bachelor of Computer Applications (BCA)</h3><p>Work Integrated Full Stack AI Development</p><strong>Jain (Deemed-to-be) University · Kochi</strong><small>First year · Expected graduation: update year</small></article>
+          <article class="education-item"><span class="education-year">PREVIOUS EDUCATION</span><h3>Higher Secondary — Biology Science</h3><p>Sacred Hearts CGHSS, Thrissur</p><small>Completed: update year</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea?<br><span class="accent-text">Let's talk.</span></h2><p class="contact-intro">I'm open to learning opportunities, student collaborations, project discussions and connecting with people in tech.</p><div class="contact-details"><a href="mailto:your.email@example.com">your.email@example.com ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span>Kochi, Kerala, India</span></div></div>
+        <form class="contact-form" id="contactForm" novalidate><h3>Send a message</h3><p class="form-note">This demo validates your entries in the browser. It does not send or store messages.</p>
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button class="btn btn-primary submit-button" type="submit">Validate message <span>↗</span></button><p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">S</span><span>sona<span class="brand-dot">.</span></span></a><p>Designed with curiosity. Built while learning.</p><span>© <span id="year"></span> Sona K Sojan</span></div></footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <div class="modal" id="certificateModal" role="dialog" aria-modal="true" aria-label="Certificate preview" aria-hidden="true"><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close preview">×</button><p class="eyebrow">CERTIFICATE PREVIEW</p><div class="modal-preview" id="modalPreview">Add a certificate image in the assets folder, then update its file path in index.html.</div></div></div>
+</body>
+</html>
