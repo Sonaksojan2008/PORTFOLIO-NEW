@@ -112,6 +112,7 @@ Jain (Deemed-to-be) University, Kochi
 I believe in continuous learning, practical experience, and improving my technical knowledge one step at a time.
 
 **"Learning today, building tomorrow."**
+##Bye
 
 ---
 
